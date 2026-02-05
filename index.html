@@ -114,26 +114,39 @@
       document.querySelectorAll('section').forEach(sec => sec.style.display = 'none');
       document.getElementById(id).style.display = 'block';
     }
+// 📚 Libros cargados desde el archivo JSON
+let libros = [];
 
-    // 📚 Lista de libros de ejemplo
-    const libros = [
-      {titulo: "El pequeño dragón", autor: "Ana López"},
-      {titulo: "Aventuras en el bosque", autor: "Juan Pérez"},
-      {titulo: "El diario secreto", autor: "Lucía Gómez"},
-      {titulo: "Misterios de la escuela", autor: "Carlos Ruiz"},
-      {titulo: "Cuentos divertidos", autor: "Sofía Martínez"}
-    ];
+// Cargar libros desde libros.json
+fetch('libros.json')
+  .then(response => response.json())
+  .then(data => {
+    libros = data;
+    console.log("Libros cargados:", libros);
+  })
+  .catch(error => {
+    console.error("Error cargando libros:", error);
+  });
 
-    // Función para recomendar un libro aleatorio
-    function recomendarLibro() {
-      const libro = libros[Math.floor(Math.random() * libros.length)];
-      const display = document.getElementById('book-display');
+function recomendarLibro() {
+  if (libros.length === 0) {
+    alert("Los libros aún se están cargando, espera un momento 😊");
+    return;
+  }
 
-      const div = document.createElement('div');
-      div.className = 'book';
-      div.innerHTML = `<h3>${libro.titulo}</h3><p>Autor: ${libro.autor}</p>`;
-      display.appendChild(div);
-    }
+  const libro = libros[Math.floor(Math.random() * libros.length)];
+  const display = document.getElementById('book-display');
+
+  display.innerHTML = `
+    <div class="book">
+      <img src="${libro.imagen}" alt="${libro.titulo}" style="width:100%; border-radius:10px;">
+      <h3>${libro.titulo}</h3>
+      <p>${libro.autor}</p>
+    </div>
+  `;
+}
+
+   
 
   </script>
 
