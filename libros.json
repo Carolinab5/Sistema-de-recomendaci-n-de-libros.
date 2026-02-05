@@ -1,0 +1,152 @@
+[
+  {
+    "titulo": "El pequeño dragón",
+    "autor": "Ana López",
+    "generos": ["aventura", "fantasia"],
+    "edad": 7,
+    "imagen": "https://i.postimg.cc/vBxt3gQg/IMG-3351.jpg"
+  },
+  {
+    "titulo": "Tan especial como quieras ser",
+    "autor": "Raquel Díaz Reguera",
+    "generos": ["educación emocional"],
+    "edad": 6,
+    "imagen": "https://i.postimg.cc/Wp6XKZGQ/IMG-3352.jpg"
+  },
+  {
+    "titulo": "Geronimo Stilton. El Reino de la Fantasía",
+    "autor": "Elisabetta Dami",
+    "generos": ["fantasía"],
+    "edad": 9,
+    "imagen": "https://i.postimg.cc/DZSBHpc1/IMG-3350.jpg"
+  },
+  {
+    "titulo": "Princesas dragón: El misterio del huevo dorado",
+    "autor": "Pedro Mañas Romero",
+    "generos": ["aventura", "humor"],
+    "edad": 6,
+    "imagen": "https://i.postimg.cc/W1KVxCGM/IMG-3349.jpg"
+  },
+  {
+    "titulo": "Felix y Calcita. Mi primer cómic",
+    "autor": "Artur Laperla",
+    "generos": ["acción", "aventura"],
+    "edad": 7,
+    "imagen": "https://i.postimg.cc/g0Wxfxq0/IMG-3353.jpg"
+  },
+  {
+    "titulo": "Los Futbolísimos. El misterio de los árbitros dormidos",
+    "autor": "Roberto Santiago",
+    "generos": ["deporte", "misterio"],
+    "edad": 8,
+    "imagen": "https://i.postimg.cc/wvqjzvTp/IMG-3354.jpg"
+  },
+  {
+    "titulo": "Dragones y malvaviscos. Zoé y Sasafras",
+    "autor": "Asia Citro",
+    "generos": ["aventura", "fantasia"],
+    "edad": 8,
+    "imagen": "https://i.postimg.cc/BQ9QZMvK/IMG-3355.jpg"
+  },
+  {
+    "titulo": "Wonder. La Lección de August",
+    "autor": "R.J. Palacio",
+    "generos": ["educación emocional", "valores"],
+    "edad": 9,
+    "imagen": "https://i.postimg.cc/wTmy0110/IMG-3356.jpg"
+  },
+  {
+    "titulo": "Diario de Greg 1",
+    "autor": "Jeff Kiney",
+    "generos": ["humor"],
+    "edad": 6,
+    "imagen": "https://i.postimg.cc/9XNgyn9L/IMG-3359.jpg"
+  },
+  {
+    "titulo": "Un jardín propio",
+    "autor": "Marta Ardite, Alicia Varela",
+    "generos": ["creatividad"],
+    "edad": 6,
+    "imagen": "https://i.postimg.cc/cJpwsft3/IMG-3360.jpg"
+  },
+  {
+    "titulo": "Medianoche en la luna",
+    "autor": "Mary Pope Osborne",
+    "generos": ["aventura", "ciencia ficción"],
+    "edad": 7,
+    "imagen": "https://i.postimg.cc/jqgqPtvL/IMG-3362.jpg"
+  },
+  {
+    "titulo": "Aventura en el ártico",
+    "autor": "Mary Pope Osborne",
+    "generos": ["aventura", "fantasía"],
+    "edad": 7,
+    "imagen": "https://i.postimg.cc/WzDBMLbB/IMG-3363.jpg"
+  },
+  {
+    "titulo": "Nate el grande. Único en su clase",
+    "autor": "Lincoln Peirce",
+    "generos": ["humor"],
+    "edad": 9,
+    "imagen": "https://i.postimg.cc/FztMgCdQ/IMG-3365.jpg"
+  },
+  {
+    "titulo": "Mondragó. La gran prueba",
+    "autor": "Ana Galán",
+    "generos": ["aventura"],
+    "edad": 7,
+    "imagen": "https://i.postimg.cc/RhLv3xsS/IMG-3366.jpg"
+  },
+  {
+    "titulo": "Historias para todo el año",
+    "autor": "Ángela McAllister",
+    "generos": ["cuentos"],
+    "edad": 6,
+    "imagen": "https://i.postimg.cc/rmGBjCS8/IMG-3367.jpg"
+  },
+  {
+    "titulo": "El club de los Kakamonstruos",
+    "autor": "Ana Coto Fernández",
+    "generos": ["educación emocional"],
+    "edad": 7,
+    "imagen": "https://i.postimg.cc/0jBc0bH7/IMG-3368.jpg"
+  },
+  {
+    "titulo": "Astrogames 6. Un equipo a prueba de magia",
+    "autor": "Leo Bican, Pablo Broseta",
+    "generos": ["aventura"],
+    "edad": 10,
+    "imagen": "https://i.postimg.cc/Pxcw6YTP/IMG-3371.jpg"
+  },
+  {
+    "titulo": "Los Once 1. El delantero que volaba al atardecer",
+    "autor": "Roberto Santiago",
+    "generos": ["deporte", "amistad"],
+    "edad": 10,
+    "imagen": "https://i.postimg.cc/151B0nB4/IMG-3372.jpg"
+  },
+  {
+    "titulo": "La puerta de los tres cerrojos",
+    "autor": "Sonia Fernández",
+    "generos": ["aventura"],
+    "edad": 9,
+    "imagen": "https://i.postimg.cc/4NwcKmSk/IMG-3373.jpg"
+  },
+  {
+    "titulo": "Me llamo Rebel",
+    "autor": "Ross Montgomery",
+    "generos": ["aventura"],
+    "edad": 10,
+    "imagen": "https://i.postimg.cc/vBM8Lv4q/IMG-3374.jpg"
+  },
+  {
+    "titulo": "Familia a la fuga. Infiltrados en la gran ciudad",
+    "autor": "Ana Campoy",
+    "generos": ["aventura"],
+    "edad": 10,
+    "imagen": "https://i.postimg.cc/sDtr4J8P/IMG-3375.jpg"
+  }
+]
+
+
+
